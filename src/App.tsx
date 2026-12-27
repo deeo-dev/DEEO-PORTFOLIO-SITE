@@ -6,13 +6,9 @@ function App() {
       <div className="card1">
         <h1>DEEO</h1>
         <p>Um desenvolvedor desktop, mobile e web.</p>
+        <p>Esta página foi desenvolvida usando React, Vite e TypeScript.</p>
       </div>
-
-      <div className="card2">
-        <h2>
-          <a href="https://tentan.pages.dev" target="_blank" rel="noopener noreferrer">Tentan</a>: Uma rede social simples que estou desenvolvendo, estou usando React, TypeScrip e Vite.
-        </h2>
-      </div>
+      <footer>₢ 2026 DEEO</footer>
     </section>
   );
 }
