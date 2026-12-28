@@ -8,9 +8,9 @@ function App() {
         <p>Um desenvolvedor desktop, mobile e web.</p>
         <p>Esta página foi desenvolvida usando React, Vite e TypeScript.</p>
       </div>
-      <footer>₢ 2026 DEEO</footer>
+      <footer>₢ {new Date().getFullYear()} DEEO</footer>
     </section>
   );
 }
 
-export default App;
+export default App;   
