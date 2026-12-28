@@ -24,6 +24,12 @@ p {
     color: #0077b6;
 }
 
+a {
+  text-decoration: none;
+  display: grid;
+  justify-items: center;
+}         
+
 footer {
     color: #0077b6;
 }
