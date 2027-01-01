@@ -7,6 +7,12 @@ function App() {
         <h1>DEEO</h1>
         <p>Um desenvolvedor desktop, mobile e web.</p>
         <p>Esta página foi desenvolvida usando React, Vite e TypeScript.</p>
+        <form action="https://formspree.io/f/xjyrzqyz" method="POST">
+          <input type="text" name="name" placeholder="Seu Nome" required />
+          <input type="email" name="_replyto" placeholder="Seu E-mail" required />
+          <textarea name="message" placeholder="Mensagem" required></textarea>
+          <button type="submit">Enviar</button>
+        </form>
         <a href="https://github.com/deeo-dev/DEEO-SITE/" className="link" target="_blank" rel="noopener noreferrer">
           <span>Código fonte do portfólio</span>
           <svg width="40" height="40" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
