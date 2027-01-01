@@ -7,6 +7,7 @@ function App() {
         <h1>DEEO</h1>
         <p>Um desenvolvedor desktop, mobile e web.</p>
         <p>Esta página foi desenvolvida usando React, Vite e TypeScript.</p>
+        <h2>Contate-me</h2>
         <form action="https://formspree.io/f/xjyrzqyz" method="POST">
           <input type="text" name="name" placeholder="Seu Nome" required />
           <input type="email" name="_replyto" placeholder="Seu E-mail" required />
