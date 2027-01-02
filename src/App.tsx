@@ -40,11 +40,81 @@ function App() {
         <div className="ferramentas">
           <span>Ferramentas e Linguagens:</span>
           <ul>
-            <li>React</li>
-            <li>Vite</li>
-            <li>Node.js</li>
-            <li>TypeScript</li>
-            <li>Linguagem C</li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="2" fill="currentColor" stroke="none" />
+                <ellipse cx="12" cy="12" rx="9.5" ry="3.8" />
+                <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(60 12 12)" />
+                <ellipse cx="12" cy="12" rx="9.5" ry="3.8" transform="rotate(120 12 12)" />
+              </svg>
+              <span>React</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.7"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M13.5 2.5 5 13.5h5.5L10 21.5l8.5-11h-5.5l.5-8z" />
+              </svg>
+              <span>Vite</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 2.5 20.5 7.5v9L12 21.5 3.5 16.5v-9L12 2.5z" />
+                <path d="M9 15v-4.5a1.5 1.5 0 0 1 3 0V15m0-2.5a1.5 1.5 0 0 1 3 0V15" />
+              </svg>
+              <span>Node.js</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <path d="M6.8 9.5h4.4M9 9.5V17" />
+                <path d="M17.3 10.6c-.4-.6-1-.9-1.8-.9-.9 0-1.6.5-1.6 1.2 0 1.5 3.3.8 3.3 2.5 0 .8-.7 1.4-1.8 1.4-.8 0-1.5-.3-1.9-.9" />
+              </svg>
+              <span>TypeScript</span>
+            </li>
+            <li>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M12 2.5 20.5 7.5v9L12 21.5 3.5 16.5v-9L12 2.5z" />
+                <path d="M15.2 9.8a4.2 4.2 0 1 0 0 4.4" />
+              </svg>
+              <span>Linguagem C</span>
+            </li>
           </ul>
         </div>
 
@@ -88,8 +158,8 @@ function App() {
         >
           <span>Código fonte do portfólio</span>
           <svg
-            width="40"
-            height="40"
+            width="32"
+            height="32"
             viewBox="0 0 16 16"
             fill="currentColor"
             aria-hidden="true"
